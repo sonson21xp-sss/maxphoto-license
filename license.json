@@ -64,18 +64,6 @@
       "expires": ""
     },
     {
-      "key": "XJHH-ACSJ-8ASN-EC1B",
-      "status": "active",
-      "name": "",
-      "phone": "",
-      "devices": [
-        "BSYW9G852ZFJ7H2N"
-      ],
-      "maxDevices": 1,
-      "trial_hours": 1,
-      "expires": ""
-    },
-    {
       "key": "XNPA-CA7Z-SPS6-J6PT",
       "status": "active",
       "name": "Sơn",
