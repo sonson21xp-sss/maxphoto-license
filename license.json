@@ -5,6 +5,18 @@
   ],
   "licenses": [
     {
+      "key": "95NY-A9RS-GD3G-DDS8",
+      "status": "active",
+      "name": "Luc",
+      "phone": "0852321333",
+      "devices": [
+        "V806SQKXZEZS67EA"
+      ],
+      "maxDevices": 1,
+      "trial_days": 30,
+      "expires": ""
+    },
+    {
       "key": "R5ZC-7JGR-3WWG-MS0R",
       "status": "active",
       "name": "trung",
@@ -312,5 +324,5 @@
       "expires": ""
     }
   ],
-  "updated": "2026-11-21"
+  "updated": "2026-12-01"
 }
