@@ -17,29 +17,6 @@
       "expires": ""
     },
     {
-      "key": "H80W-XBC3-8CF4-EAJT",
-      "status": "active",
-      "name": "",
-      "phone": "",
-      "devices": [
-        "K7FGVJ9M8N1JP5WZ"
-      ],
-      "maxDevices": 1,
-      "expires": ""
-    },
-    {
-      "key": "MKSV-JQAA-162F-FRHC",
-      "status": "active",
-      "name": "Kim Mạnh",
-      "phone": "0393338821",
-      "devices": [
-        "11CMPY4NWJPKK83K"
-      ],
-      "maxDevices": 1,
-      "trial_hours": 3,
-      "expires": ""
-    },
-    {
       "key": "XNPA-CA7Z-SPS6-J6PT",
       "status": "active",
       "name": "Sơn",
