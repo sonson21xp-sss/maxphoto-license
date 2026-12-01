@@ -194,18 +194,6 @@
       "expires": ""
     },
     {
-      "key": "8BRY-S6QN-7DWM-8Z14",
-      "status": "banned",
-      "name": "Kim Mạnh",
-      "phone": "0382095868",
-      "devices": [
-        "C8EJBW0TS2Z99QKG"
-      ],
-      "maxDevices": 1,
-      "trial_hours": 4,
-      "expires": ""
-    },
-    {
       "key": "4R0R-3ZPZ-8Z97-MQDW",
       "status": "active",
       "name": "Phạm Đinh Đan",
