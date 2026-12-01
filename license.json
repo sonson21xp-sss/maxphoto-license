@@ -191,18 +191,6 @@
       ],
       "maxDevices": 1,
       "expires": ""
-    },
-    {
-      "key": "JNWF-G256-3RCR-V975",
-      "status": "active",
-      "name": "hieu",
-      "phone": "0888117021",
-      "devices": [
-        "3YYG7MM4C4DJH2HJ"
-      ],
-      "maxDevices": 1,
-      "trial_hours": 3,
-      "expires": ""
     }
   ],
   "updated": "2026-12-01"
