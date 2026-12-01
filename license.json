@@ -254,18 +254,6 @@
       "expires": ""
     },
     {
-      "key": "Q8R2-PGXH-BTA9-1VR2",
-      "status": "banned",
-      "name": "sơn",
-      "phone": "0392213066",
-      "devices": [
-        "ETZRWF33VEFNH4XP"
-      ],
-      "maxDevices": 1,
-      "trial_days": 2,
-      "expires": ""
-    },
-    {
       "key": "4R0R-3ZPZ-8Z97-MQDW",
       "status": "active",
       "name": "Phạm Đinh Đan",
