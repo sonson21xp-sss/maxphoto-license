@@ -218,18 +218,6 @@
       "expires": ""
     },
     {
-      "key": "XHW9-J0C5-4WS9-Z7EJ",
-      "status": "banned",
-      "name": "Kim Mạnh",
-      "phone": "0382095868",
-      "devices": [
-        "C8EJBW0TS2Z99QKG"
-      ],
-      "maxDevices": 1,
-      "trial_hours": 3,
-      "expires": ""
-    },
-    {
       "key": "134B-REMK-PP9T-G1EG",
       "status": "active",
       "name": "TRAN HOA",
