@@ -158,18 +158,6 @@
       "expires": ""
     },
     {
-      "key": "D9NN-XSTN-D9TF-25W0",
-      "status": "banned",
-      "name": "",
-      "phone": "",
-      "devices": [
-        "YECKZPH5MKR15QKY"
-      ],
-      "maxDevices": 1,
-      "trial_hours": 3,
-      "expires": ""
-    },
-    {
       "key": "4R0R-3ZPZ-8Z97-MQDW",
       "status": "active",
       "name": "Phạm Đinh Đan",
