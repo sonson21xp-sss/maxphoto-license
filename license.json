@@ -5,8 +5,19 @@
   ],
   "licenses": [
     {
-      "key": "1MKM-D9KG-0MK1-59NZ",
+      "key": "JDYR-B2SS-YSPG-FHAW",
       "status": "active",
+      "name": "",
+      "phone": "",
+      "devices": [
+        "K7FGVJ9M8N1JP5WZ"
+      ],
+      "maxDevices": 1,
+      "expires": ""
+    },
+    {
+      "key": "1MKM-D9KG-0MK1-59NZ",
+      "status": "banned",
       "name": "",
       "phone": "",
       "devices": [
