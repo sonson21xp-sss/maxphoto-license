@@ -5,8 +5,28 @@
   ],
   "licenses": [
     {
-      "key": "ZJQ8-NDRQ-S1F6-FDNH",
+      "key": "NBGC-568T-15WZ-1R0Z",
       "status": "active",
+      "name": "",
+      "phone": "",
+      "devices": [],
+      "maxDevices": 1,
+      "expires": ""
+    },
+    {
+      "key": "DZTC-FGFD-JGRY-YZ84",
+      "status": "active",
+      "name": "",
+      "phone": "",
+      "devices": [
+        "M1JPNJ3VDYXA98SE"
+      ],
+      "maxDevices": 1,
+      "expires": ""
+    },
+    {
+      "key": "ZJQ8-NDRQ-S1F6-FDNH",
+      "status": "banned",
       "name": "",
       "phone": "",
       "devices": [
