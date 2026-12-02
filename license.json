@@ -5,6 +5,17 @@
   ],
   "licenses": [
     {
+      "key": "1MKM-D9KG-0MK1-59NZ",
+      "status": "active",
+      "name": "",
+      "phone": "",
+      "devices": [
+        "K7FGVJ9M8N1JP5WZ"
+      ],
+      "maxDevices": 1,
+      "expires": ""
+    },
+    {
       "key": "95NY-A9RS-GD3G-DDS8",
       "status": "active",
       "name": "Luc",
@@ -50,5 +61,5 @@
       "expires": ""
     }
   ],
-  "updated": "2026-12-01"
+  "updated": "2026-12-02"
 }
