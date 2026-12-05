@@ -5,6 +5,18 @@
   ],
   "licenses": [
     {
+      "key": "2V6G-5PCE-5Y7S-P3WA",
+      "status": "active",
+      "name": "",
+      "phone": "",
+      "devices": [
+        "QVJ58N9BAKMRT3Z3"
+      ],
+      "maxDevices": 1,
+      "trial_hours": 3,
+      "expires": ""
+    },
+    {
       "key": "NBGC-568T-15WZ-1R0Z",
       "status": "active",
       "name": "",
@@ -103,5 +115,5 @@
       "expires": ""
     }
   ],
-  "updated": "2026-12-02"
+  "updated": "2026-12-05"
 }
