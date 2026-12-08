@@ -5,8 +5,19 @@
   ],
   "licenses": [
     {
-      "key": "X98B-H8QF-40BH-JX14",
+      "key": "N3Y4-AQKC-A0T2-GW5D",
       "status": "active",
+      "name": "Minh Thuỷ",
+      "phone": "0866192090",
+      "devices": [
+        "4Z3AHF62ES1RF773"
+      ],
+      "maxDevices": 1,
+      "expires": ""
+    },
+    {
+      "key": "X98B-H8QF-40BH-JX14",
+      "status": "banned",
       "name": "Minh Thuỷ",
       "phone": "",
       "devices": [
