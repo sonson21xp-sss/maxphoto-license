@@ -5,6 +5,17 @@
   ],
   "licenses": [
     {
+      "key": "066A-VKBV-B59G-NTTH",
+      "status": "active",
+      "name": "",
+      "phone": "",
+      "devices": [
+        "STWWATSG6V1V6RP0"
+      ],
+      "maxDevices": 1,
+      "expires": ""
+    },
+    {
       "key": "N3Y4-AQKC-A0T2-GW5D",
       "status": "active",
       "name": "Minh Thuỷ",
@@ -136,5 +147,5 @@
       "expires": ""
     }
   ],
-  "updated": "2026-12-08"
+  "updated": "2026-12-09"
 }
