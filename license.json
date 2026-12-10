@@ -5,6 +5,18 @@
   ],
   "licenses": [
     {
+      "key": "6FTT-XE25-M8A6-19W7",
+      "status": "active",
+      "name": "Quang",
+      "phone": "0966899352",
+      "devices": [
+        "9GQ8PQG3AJ2SWPHM"
+      ],
+      "maxDevices": 1,
+      "trial_days": 375,
+      "expires": ""
+    },
+    {
       "key": "066A-VKBV-B59G-NTTH",
       "status": "active",
       "name": "",
@@ -147,5 +159,5 @@
       "expires": ""
     }
   ],
-  "updated": "2026-12-09"
+  "updated": "2026-12-10"
 }
