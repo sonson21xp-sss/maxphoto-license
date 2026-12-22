@@ -5,6 +5,17 @@
   ],
   "licenses": [
     {
+      "key": "GXGM-5M11-42MP-A7F8",
+      "status": "active",
+      "name": "Linh",
+      "phone": "0368167897",
+      "devices": [
+        "KNC6H6YXVEZBXNHS"
+      ],
+      "maxDevices": 1,
+      "expires": ""
+    },
+    {
       "key": "M6FV-8CS4-CT2E-AXH3",
       "status": "active",
       "name": "lovestone",
@@ -169,5 +180,5 @@
       "expires": ""
     }
   ],
-  "updated": "2026-12-13"
+  "updated": "2026-12-22"
 }
