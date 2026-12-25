@@ -5,6 +5,18 @@
   ],
   "licenses": [
     {
+      "key": "1MGW-2W9D-834A-QQ39",
+      "status": "active",
+      "name": "",
+      "phone": "",
+      "devices": [
+        "FQ19CNGFANQXB90R"
+      ],
+      "maxDevices": 1,
+      "trial_hours": 3,
+      "expires": ""
+    },
+    {
       "key": "GXGM-5M11-42MP-A7F8",
       "status": "active",
       "name": "Linh",
@@ -180,5 +192,5 @@
       "expires": ""
     }
   ],
-  "updated": "2026-12-22"
+  "updated": "2026-12-25"
 }
